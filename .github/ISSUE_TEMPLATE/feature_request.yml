@@ -1,0 +1,28 @@
+name: Feature Request
+description: Suggest an enhancement, new telemetry rule, or harness integration
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Please describe the feature you would like to see in `onboarding-excellence`.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Friction Point
+      description: What developer problem or onboarding failure mode does this feature solve?
+      placeholder: "When auditing onboarding flows in framework X, agents fail to detect..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed Solution
+      description: Describe your proposed CLI flag, telemetry check, or rubric change.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Any other workarounds or alternative designs you have considered?
