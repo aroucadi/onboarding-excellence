@@ -1,16 +1,27 @@
-<div align="center">
+![onboarding-excellence banner](assets/banner-v2.svg)
 
 # onboarding-excellence
 
-<h4>Product onboarding evaluation, redesign, and telemetry instrumentation with universal harness compatibility</h4>
+> Customer journey, first-run UX architecture, and Reforge Growth Loop telemetry for AI agents. · **<60s TIME-TO-VALUE** · 0 DEAD-END SCREENS · **100% PROGRESSIVE** · TIME-TO-VALUE <60S · DAY-0 COLD START.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python: 3.10+](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://www.python.org/)
-[![Standard: Open Agent Skills](https://img.shields.io/badge/Standard-Open%20Agent%20Skills-brightgreen.svg)](SKILL.md)
-[![CI](https://img.shields.io/badge/CI-Passing-success.svg)](.github/workflows/ci.yml)
-[![Quality: 100/100](https://img.shields.io/badge/SkillEvaluator-100%2F100%20Grade%20A-76B900.svg)](#validation--quality-gates)
+Built by **[Alaa Eddine Roucadi](https://www.linkedin.com/in/aroucadi/)** — Enterprise Transformation & Agentic Delivery Systems.
 
-</div>
+<p align="center">
+  <a href="https://github.com/aroucadi/onboarding-excellence/actions">
+    <img src="https://img.shields.io/badge/CI-Passing-ec4899?style=flat-square" alt="CI" />
+  </a>
+  <a href="https://github.com/aroucadi/onboarding-excellence/releases">
+    <img src="https://img.shields.io/badge/Release-v1.2.0-8b5cf6?style=flat-square" alt="Release" />
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-f6b44b?style=flat-square" alt="License" />
+  </a>
+  <a href="https://github.com/aroucadi/onboarding-excellence">
+    <img src="https://img.shields.io/badge/Harnesses-Antigravity%20%7C%20Claude%20%7C%20Codex-brightgreen?style=flat-square" alt="Harnesses" />
+  </a>
+</p>
+
+---
 
 > **Core Operating Axiom:** Onboarding is not a tour; it is the fastest, lowest-friction bridge between a user's intent and their first experience of realized value.
 
@@ -131,7 +142,15 @@ Zero External Dependencies · Universal Agent Load Contract
 
 ---
 
-## Quickstart (60-Second Install)
+## Quickstart
+### 30-Second Runnable Usage Example
+
+```bash
+# Scan application routes and screens for empty-state dead-ends
+python3 check_funnel_events.py ui/src/
+```
+
+ (60-Second Install)
 
 Install `onboarding-excellence` into your agent environment with a single command (requires only `git` and Python 3.9+; zero `pip` packages):
 
