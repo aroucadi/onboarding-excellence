@@ -40,7 +40,7 @@
 
   <!-- Top Metadata Row -->
   <g class="mono" font-size="12" letter-spacing="2.2">
-    <text x="80" y="52" class="dim">ONBOARDING-EXCELLENCE / MAIN / CUSTOMER JOURNEY & FIRST-RUN AHA MOMENT ARCHITECTURE</text>
+    <text x="80" y="52" class="dim">ONBOARDING-EXCELLENCE / MAIN / CUSTOMER JOURNEY &amp; FIRST-RUN AHA MOMENT ARCHITECTURE</text>
     <text x="1840" y="52" text-anchor="end" class="muted">github.com/aroucadi/onboarding-excellence</text>
   </g>
   <line x1="80" y1="72" x2="1840" y2="72" stroke="#1d1f2b"/>
@@ -48,11 +48,9 @@
   <!-- Logo Mark Reticle -->
   <g transform="translate(80 172) scale(1.4)" filter="url(#glow)">
     
-  <circle cx="50" cy="50" r="42" fill="none" stroke="#ec4899" stroke-width="2.5"/>
-  <circle cx="50" cy="50" r="32" fill="none" stroke="#ec4899" stroke-width="1" stroke-dasharray="4 4"/>
-  <polygon points="50,18 56,44 50,40 44,44" fill="#ec4899"/>
-  <polygon points="50,82 56,56 50,60 44,56" fill="#8b5cf6"/>
-  <circle cx="50" cy="50" r="5" fill="#f7f7fb"/>
+  <polygon points="50,14 86,50 50,86 14,50" fill="none" stroke="#ec4899" stroke-width="2.5"/>
+  <polygon points="50,26 74,50 50,74 26,50" fill="none" stroke="#8b5cf6" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <circle cx="50" cy="50" r="6" fill="#ec4899"/>
 
   </g>
 
@@ -66,7 +64,7 @@
 
   <!-- Feature Chips -->
   <g class="mono" font-size="14" font-weight="700" letter-spacing="2.4">
-    <text x="290" y="336" class="white"><tspan fill="#ec4899">+ </tspan>TIME-TO-VALUE <60S</text>
+    <text x="290" y="336" class="white"><tspan fill="#ec4899">+ </tspan>TIME-TO-VALUE &lt;60S</text>
     <text x="680" y="336" class="white"><tspan fill="#ec4899">+ </tspan>DAY-0 COLD START</text>
     <text x="1070" y="336" class="white"><tspan fill="#ec4899">+ </tspan>ZERO-STATE TELEMETRY</text>
     
@@ -94,11 +92,11 @@
     <g font-size="13">
       
       <text x="0" y="40" class="accent-hot" font-weight="800">&gt;</text>
-      <text x="24" y="40" class="white" font-weight="800" letter-spacing="1.5">TIME-TO-VALUE <60S</text>
+      <text x="24" y="40" class="white" font-weight="800" letter-spacing="1.5">TIME-TO-VALUE &lt;60S</text>
       <text x="24" y="60" class="muted">Drives users to the core Aha moment within 1 minute</text>
       <text x="600" y="40" class="accent-hot" font-weight="800">&gt;</text>
       <text x="624" y="40" class="white" font-weight="800" letter-spacing="1.5">DAY-0 COLD START</text>
-      <text x="624" y="60" class="muted">Pre-populated sandboxes, templates & AI autofill</text>
+      <text x="624" y="60" class="muted">Pre-populated sandboxes, templates &amp; AI autofill</text>
       <text x="1200" y="40" class="accent-hot" font-weight="800">&gt;</text>
       <text x="1224" y="40" class="white" font-weight="800" letter-spacing="1.5">SETUP SLOPE DESIGN</text>
       <text x="1224" y="60" class="muted">Progressive disclosure preventing cognitive fatigue</text>
@@ -119,7 +117,7 @@
     <line x1="0" y1="0" x2="1760" y2="0" stroke="#2a2c3a"/>
     <line x1="842" y1="0" x2="918" y2="0" stroke="#ec4899" stroke-width="3"/>
     <g class="sans" font-weight="800" text-anchor="middle">
-      <text x="147" y="66" font-size="52" fill="#ec4899"><60s</text>
+      <text x="147" y="66" font-size="52" fill="#ec4899">&lt;60s</text>
       <text x="440" y="66" font-size="52" fill="#ec4899">0</text>
       <text x="733" y="66" font-size="52" fill="#ec4899">100%</text>
       <text x="1027" y="66" font-size="52" fill="#8b5cf6">3</text>
